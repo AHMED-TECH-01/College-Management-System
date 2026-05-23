@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.exe
+college
+college.exe
+
+# Runtime data
+data/
+reports/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
